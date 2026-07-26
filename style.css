@@ -1,0 +1,79 @@
+body {
+    font-family: sans-serif;
+    background-color: rgb(245, 240, 240);
+}
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 15px 20px;
+    background-color: #75c9e7;
+    color:white;
+}
+.topbar select {
+    padding: 5px;
+    border-radius: 5px;
+}
+.container {
+    display :flex;
+}
+.sidebar{
+    width: 220px;
+    height: 100vh;
+    background-color: #6a6d69;
+    color:rgb(237, 191, 191);
+    padding: 20px;
+}
+.sidebar p{
+    margin:15px 0;
+    cursor:pointer;
+}
+.sidebar p:hover{
+
+color: #333;
+}
+.main{
+flex: 1;
+padding: 20px;
+}
+.card {
+    flex: 1;
+    background: #ffffff;
+    color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+}
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.chart,
+.transactions,
+.insights {
+    margin-top: 30px;
+    background: #ffffff;  
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #eaf2f8;;
+}

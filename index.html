@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8">
+    <title>Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">
+    <h2>Finance Dashboard</h2>
+
+    <select id="role">
+        <option value="admin">Admin</option>
+        <option value="viewer">Viewer</option>
+    </select>
+</div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <p> Dashboard</p>
+        <p> Activity</p>
+        <p>Analysis</p>
+    </div>
+
+    <div class="main">
+
+        <div class="cards">
+
+            <div class="card">
+                <h3> Current Balance</h3>
+                <p id="balance">Rs0</p>
+            </div>
+
+            <div class="card">
+                <h3> Money In</h3>
+                <p id="income">Rs0</p>
+            </div>
+
+            <div class="card">
+                <h3> Money Out</h3>
+                <p id="expense">Rs0</p>
+            </div>
+
+        </div>
+
+        <div class="chart">Chart section</div>
+        <div class="transactions">
+
+    <h3>Recent Activity</h3>
+
+    <input type="text" id="search" placeholder="Search here...">
+
+    <table id="transactionTable" width="100%">
+
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Category</th>
+                <th>Type</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        </tbody>
+
+    </table>
+
+</div>
+        <div class="insights">Insights section</div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
